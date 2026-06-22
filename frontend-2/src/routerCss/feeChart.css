@@ -1,0 +1,431 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fc-body {
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 30px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fc-wrapper {
+    width: 100%;
+    max-width: 900px;
+}
+
+.fc-card {
+
+    background: #fff;
+
+    border-radius: 28px;
+
+    padding: 40px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05),
+        0 20px 60px rgba(0, 0, 0, .08);
+
+    animation: fcFade .5s ease;
+}
+
+@keyframes fcFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================
+   HEADER
+===================== */
+
+.fc-header {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.fc-title {
+
+    font-size: 2.2rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 10px;
+}
+
+.fc-subtitle {
+
+    color: #64748b;
+
+    font-size: 15px;
+}
+
+/* =====================
+   ADD BUTTON
+===================== */
+
+.fc-add-btn {
+
+    width: 100%;
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    margin-bottom: 25px;
+
+    color: white;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(135deg,
+            #2563eb,
+            #3b82f6);
+
+    transition: .3s;
+}
+
+.fc-add-btn:hover {
+
+    transform: translateY(-3px);
+}
+
+/* =====================
+   FORM
+===================== */
+
+.fc-form {
+    width: 100%;
+}
+
+.fc-section-title {
+
+    font-size: 1.1rem;
+
+    font-weight: 700;
+
+    color: #0f172a;
+
+    margin-bottom: 18px;
+}
+
+/* =====================
+   DEPARTMENT GRID
+===================== */
+
+.fc-department-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(120px, 1fr));
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.fc-dept-card {
+
+    border: 2px solid #e2e8f0;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    background: white;
+}
+
+.fc-dept-card:hover {
+
+    border-color: #2563eb;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px rgba(37, 99, 235, .10);
+}
+
+.fc-dept-active {
+
+    border-color: #2563eb;
+
+    background: #eff6ff;
+}
+
+.fc-radio {
+
+    display: none;
+}
+
+.fc-dept-name {
+
+    font-size: 1rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+/* =====================
+   SUBMIT BUTTON
+===================== */
+
+.fc-submit-btn {
+
+    width: 100%;
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(135deg,
+            #16a34a,
+            #22c55e);
+
+    transition: .3s;
+}
+
+.fc-submit-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(34, 197, 94, .25);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media(max-width:768px) {
+
+    .fc-card {
+
+        padding: 25px;
+    }
+
+    .fc-title {
+
+        font-size: 1.8rem;
+    }
+}
+
+@media(max-width:480px) {
+
+    .fc-body {
+
+        padding: 15px;
+    }
+
+    .fc-card {
+
+        padding: 20px;
+    }
+
+    .fc-title {
+
+        font-size: 1.5rem;
+    }
+
+    .fc-department-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+.app-loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #f8fafc,
+            #eef2ff);
+
+    z-index: 9999;
+}
+
+/* Card */
+
+.loader-card {
+
+    text-align: center;
+}
+
+/* Main Ring */
+
+.loader-ring {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    background:
+        conic-gradient(from 0deg,
+            #2563eb,
+            #7c3aed,
+            #2563eb);
+
+    animation:
+        spin 1.5s linear infinite;
+
+    padding: 8px;
+
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, .25);
+}
+
+/* Inner Circle */
+
+.loader-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+/* Logo */
+
+.loader-logo {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    color: #2563eb;
+
+    letter-spacing: 2px;
+}
+
+/* Text */
+
+.loader-title {
+
+    margin-top: 28px;
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.loader-subtitle {
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+
+    .loader-ring {
+
+        width: 110px;
+
+        height: 110px;
+    }
+
+    .loader-logo {
+
+        font-size: 26px;
+    }
+
+    .loader-title {
+
+        font-size: 1.2rem;
+    }
+}

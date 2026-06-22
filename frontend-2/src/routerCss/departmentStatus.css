@@ -1,0 +1,546 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ds-body {
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 30px 20px;
+}
+
+.ds-wrapper {
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* =====================
+   HEADER CARD
+===================== */
+
+.ds-header-card {
+
+    background: #fff;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .06);
+
+    margin-bottom: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.ds-title {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 15px;
+}
+
+.ds-meta {
+
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+.ds-badge {
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    padding: 10px 16px;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+.ds-batch {
+
+    background: #ecfdf5;
+
+    color: #16a34a;
+}
+
+/* =====================
+   ACTION BUTTONS
+===================== */
+
+.ds-actions {
+
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+.ds-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 12px 18px;
+
+    border-radius: 12px;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.ds-edit {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+.ds-delete {
+
+    background: #ef4444;
+
+    color: white;
+}
+
+.ds-add {
+
+    background: #16a34a;
+
+    color: white;
+}
+
+.ds-btn:hover {
+
+    transform: translateY(-3px);
+}
+
+/* =====================
+   STUDENT SECTION
+===================== */
+
+.ds-student-section {
+
+    background: #fff;
+
+    border-radius: 24px;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.ds-section-title {
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 20px;
+}
+
+/* =====================
+   TABLE
+===================== */
+
+.ds-table-wrap {
+
+    overflow-x: auto;
+}
+
+.ds-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+.ds-table thead {
+
+    background: #f1f5f9;
+}
+
+.ds-table th {
+
+    padding: 15px;
+
+    text-align: left;
+
+    color: #0f172a;
+
+    font-weight: 700;
+}
+
+.ds-table td {
+
+    padding: 15px;
+
+    border-top: 1px solid #e2e8f0;
+
+    color: #475569;
+}
+
+.ds-table tbody tr {
+
+    transition: .3s;
+}
+
+.ds-table tbody tr:hover {
+
+    background: #f8fafc;
+}
+
+.ds-student-img {
+
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 3px solid #e2e8f0;
+}
+
+/* =====================
+   MINI BUTTONS
+===================== */
+
+.ds-action-group {
+
+    display: flex;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+}
+
+.ds-mini-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 8px 12px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.ds-view {
+
+    background: #dbeafe;
+
+    color: #2563eb;
+}
+
+.ds-edit-mini {
+
+    background: #dcfce7;
+
+    color: #16a34a;
+}
+
+.ds-delete-mini {
+
+    background: #fee2e2;
+
+    color: #dc2626;
+}
+
+.ds-mini-btn:hover {
+
+    transform: translateY(-2px);
+}
+
+/* =====================
+   EMPTY STATE
+===================== */
+
+.ds-empty {
+
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+.ds-empty-icon {
+
+    font-size: 4rem;
+
+    margin-bottom: 15px;
+}
+
+.ds-empty h3 {
+
+    color: #0f172a;
+
+    margin-bottom: 10px;
+}
+
+.ds-empty p {
+
+    color: #64748b;
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media(max-width:768px) {
+
+    .ds-header-card {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .ds-title {
+
+        font-size: 1.6rem;
+    }
+
+    .ds-actions {
+
+        width: 100%;
+    }
+
+    .ds-btn {
+
+        flex: 1;
+    }
+}
+
+@media(max-width:480px) {
+
+    .ds-body {
+
+        padding: 15px;
+    }
+
+    .ds-student-section {
+
+        padding: 15px;
+    }
+
+    .ds-title {
+
+        font-size: 1.3rem;
+    }
+
+    .ds-table th,
+    .ds-table td {
+
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .ds-student-img {
+
+        width: 45px;
+        height: 45px;
+    }
+
+    .ds-action-group {
+
+        flex-direction: column;
+    }
+
+    .ds-mini-btn {
+
+        width: 100%;
+    }
+}
+
+.app-loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #f8fafc,
+            #eef2ff);
+
+    z-index: 9999;
+}
+
+/* Card */
+
+.loader-card {
+
+    text-align: center;
+}
+
+/* Main Ring */
+
+.loader-ring {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    background:
+        conic-gradient(from 0deg,
+            #2563eb,
+            #7c3aed,
+            #2563eb);
+
+    animation:
+        spin 1.5s linear infinite;
+
+    padding: 8px;
+
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, .25);
+}
+
+/* Inner Circle */
+
+.loader-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+/* Logo */
+
+.loader-logo {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    color: #2563eb;
+
+    letter-spacing: 2px;
+}
+
+/* Text */
+
+.loader-title {
+
+    margin-top: 28px;
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.loader-subtitle {
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+
+    .loader-ring {
+
+        width: 110px;
+
+        height: 110px;
+    }
+
+    .loader-logo {
+
+        font-size: 26px;
+    }
+
+    .loader-title {
+
+        font-size: 1.2rem;
+    }
+}

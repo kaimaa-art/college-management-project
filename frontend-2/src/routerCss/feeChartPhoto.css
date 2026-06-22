@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fcp-body {
+
+    min-height: 100vh;
+
+    background: #f8fafc;
+
+    padding: 30px 20px;
+}
+
+.fcp-wrapper {
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.fcp-card {
+
+    background: #fff;
+
+    border-radius: 28px;
+
+    padding: 30px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05),
+        0 20px 60px rgba(0, 0, 0, .08);
+
+    animation: fcpFade .5s ease;
+}
+
+@keyframes fcpFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================
+   HEADER
+===================== */
+
+.fcp-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
+}
+
+.fcp-title {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.fcp-update-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 14px 20px;
+
+    border-radius: 14px;
+
+    color: white;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(135deg,
+            #2563eb,
+            #3b82f6);
+
+    transition: .3s;
+}
+
+.fcp-update-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(37, 99, 235, .25);
+}
+
+/* =====================
+   IMAGE
+===================== */
+
+.fcp-image {
+
+    width: 100%;
+
+    border-radius: 20px;
+
+    border: 1px solid #e2e8f0;
+
+    display: block;
+}
+
+/* =====================
+   EMPTY STATE
+===================== */
+
+.fcp-empty {
+
+    min-height: 70vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background: #fff;
+
+    border-radius: 28px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.fcp-empty-icon {
+
+    font-size: 4rem;
+
+    margin-bottom: 20px;
+}
+
+.fcp-empty-title {
+
+    font-size: 2rem;
+
+    color: #0f172a;
+
+    margin-bottom: 10px;
+}
+
+.fcp-empty p {
+
+    color: #64748b;
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media(max-width:768px) {
+
+    .fcp-card {
+
+        padding: 20px;
+    }
+
+    .fcp-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .fcp-title {
+
+        font-size: 1.6rem;
+    }
+
+    .fcp-update-btn {
+
+        width: 100%;
+    }
+}
+
+@media(max-width:480px) {
+
+    .fcp-body {
+
+        padding: 15px;
+    }
+
+    .fcp-card {
+
+        padding: 15px;
+    }
+
+    .fcp-title {
+
+        font-size: 1.3rem;
+    }
+
+    .fcp-empty-title {
+
+        font-size: 1.5rem;
+    }
+}
+
+.app-loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #f8fafc,
+            #eef2ff);
+
+    z-index: 9999;
+}
+
+/* Card */
+
+.loader-card {
+
+    text-align: center;
+}
+
+/* Main Ring */
+
+.loader-ring {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    background:
+        conic-gradient(from 0deg,
+            #2563eb,
+            #7c3aed,
+            #2563eb);
+
+    animation:
+        spin 1.5s linear infinite;
+
+    padding: 8px;
+
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, .25);
+}
+
+/* Inner Circle */
+
+.loader-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+/* Logo */
+
+.loader-logo {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    color: #2563eb;
+
+    letter-spacing: 2px;
+}
+
+/* Text */
+
+.loader-title {
+
+    margin-top: 28px;
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.loader-subtitle {
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+
+    .loader-ring {
+
+        width: 110px;
+
+        height: 110px;
+    }
+
+    .loader-logo {
+
+        font-size: 26px;
+    }
+
+    .loader-title {
+
+        font-size: 1.2rem;
+    }
+}

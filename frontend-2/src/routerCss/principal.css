@@ -1,0 +1,601 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pr-body {
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 30px 20px;
+}
+
+.pr-error {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* =====================
+   HERO
+===================== */
+
+.pr-hero {
+    max-width: 1400px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.pr-hero-card {
+
+    background: white;
+
+    border-radius: 28px;
+
+    padding: 35px;
+
+    display: grid;
+
+    grid-template-columns:
+        350px 1fr;
+
+    gap: 35px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05),
+        0 20px 60px rgba(0, 0, 0, .08);
+}
+
+.pr-photo-box {
+    width: 100%;
+}
+
+.pr-photo {
+
+    width: 100%;
+
+    height: 420px;
+
+    object-fit: cover;
+
+    border-radius: 24px;
+}
+
+.pr-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pr-badge {
+
+    display: inline-block;
+
+    width: max-content;
+
+    padding: 8px 16px;
+
+    border-radius: 999px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.pr-title {
+
+    font-size: 2.5rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 20px;
+}
+
+.pr-message {
+
+    color: #475569;
+
+    line-height: 1.9;
+
+    font-size: 16px;
+}
+
+/* =====================
+   SIGNATURE
+===================== */
+
+.pr-signature-section {
+    max-width: 1400px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.pr-signature-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.pr-signature-message {
+
+    color: #334155;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.pr-signature h2 {
+
+    color: #0f172a;
+
+    margin-bottom: 8px;
+}
+
+.pr-signature span {
+
+    color: #64748b;
+
+    font-weight: 600;
+}
+
+/* =====================
+   GRID
+===================== */
+
+.pr-grid {
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(350px, 1fr));
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.pr-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, .05);
+}
+
+.pr-card-title {
+
+    color: #0f172a;
+
+    margin-bottom: 20px;
+
+    font-size: 1.3rem;
+
+    font-weight: 800;
+}
+
+/* =====================
+   CONTACT
+===================== */
+
+.pr-contact h3 {
+
+    color: #0f172a;
+
+    margin-bottom: 12px;
+}
+
+.pr-contact p {
+
+    color: #475569;
+
+    margin-bottom: 10px;
+
+    line-height: 1.7;
+}
+
+.pr-socials {
+
+    margin-top: 20px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.pr-social-btn {
+
+    text-decoration: none;
+
+    padding: 10px 16px;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.pr-social-btn:hover {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+/* =====================
+   LINKS
+===================== */
+
+.pr-links {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+}
+
+.pr-link-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(135deg,
+            #2563eb,
+            #3b82f6);
+
+    color: white;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.pr-link-btn:hover {
+
+    transform: translateY(-3px);
+}
+
+/* =====================
+   LOCATION
+===================== */
+
+.pr-location-text {
+
+    color: #475569;
+
+    line-height: 1.8;
+}
+
+/* =====================
+   MAP
+===================== */
+
+.pr-map-section {
+
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+.pr-map-title {
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 20px;
+}
+
+.pr-map-wrapper {
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05);
+}
+
+.pr-map {
+
+    display: block;
+
+    border: none;
+}
+
+/* =====================
+   ANIMATION
+===================== */
+
+.pr-hero-card,
+.pr-signature-card,
+.pr-card,
+.pr-map-wrapper {
+
+    animation: prFade .5s ease;
+}
+
+@keyframes prFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================
+   TABLET
+===================== */
+
+@media(max-width:900px) {
+
+    .pr-hero-card {
+
+        grid-template-columns: 1fr;
+    }
+
+    .pr-photo {
+
+        height: 350px;
+    }
+
+    .pr-title {
+
+        font-size: 2rem;
+    }
+}
+
+/* =====================
+   MOBILE
+===================== */
+
+@media(max-width:480px) {
+
+    .pr-body {
+
+        padding: 15px;
+    }
+
+    .pr-title {
+
+        font-size: 1.6rem;
+    }
+
+    .pr-photo {
+
+        height: 280px;
+    }
+
+    .pr-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .pr-links {
+
+        grid-template-columns: 1fr;
+    }
+
+    .pr-card,
+    .pr-signature-card,
+    .pr-hero-card {
+
+        padding: 20px;
+    }
+
+    .pr-map-title {
+
+        font-size: 1.5rem;
+    }
+}
+
+.app-loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #f8fafc,
+            #eef2ff);
+
+    z-index: 9999;
+}
+
+/* Card */
+
+.loader-card {
+
+    text-align: center;
+}
+
+/* Main Ring */
+
+.loader-ring {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    background:
+        conic-gradient(from 0deg,
+            #2563eb,
+            #7c3aed,
+            #2563eb);
+
+    animation:
+        spin 1.5s linear infinite;
+
+    padding: 8px;
+
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, .25);
+}
+
+/* Inner Circle */
+
+.loader-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+/* Logo */
+
+.loader-logo {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    color: #2563eb;
+
+    letter-spacing: 2px;
+}
+
+/* Text */
+
+.loader-title {
+
+    margin-top: 28px;
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.loader-subtitle {
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+
+    .loader-ring {
+
+        width: 110px;
+
+        height: 110px;
+    }
+
+    .loader-logo {
+
+        font-size: 26px;
+    }
+
+    .loader-title {
+
+        font-size: 1.2rem;
+    }
+}

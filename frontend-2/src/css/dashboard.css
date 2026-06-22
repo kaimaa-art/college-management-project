@@ -1,0 +1,955 @@
+/* ==========================================
+   DASHBOARD V2 - PART 1
+   BASE + HEADER + HERO
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --accent: #0ea5e9;
+
+  --bg: #f8fafc;
+  --card: #ffffff;
+
+  --text: #0f172a;
+  --text-light: #64748b;
+
+  --border: #e2e8f0;
+
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, .05);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, .08);
+  --shadow-lg: 0 20px 45px rgba(15, 23, 42, .12);
+
+  --radius: 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+  background-color: #eee;
+}
+
+/* ==========================================
+   COLLEGE HEADER
+========================================== */
+
+.college-logo {
+  width: min(1200px, 95%);
+  margin: 30px auto;
+  background: var(--card);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  border: 1px solid var(--border);
+}
+
+.college-logo-1 {
+  flex-shrink: 0;
+}
+
+.college-logo-1 img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 4px solid #eff6ff;
+  transition: .35s;
+}
+
+.college-logo-1 img:hover {
+  transform: scale(1.05);
+}
+
+.college-logo-2 {
+  flex: 1;
+}
+
+.college-logo-2 h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.college-logo-2 p {
+  color: var(--text-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.dashboard-btns {
+  display: flex;
+  gap: 14px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.add-result,
+.logout-btn {
+  border: none;
+  cursor: pointer;
+  padding: 12px 24px;
+  border-radius: 14px;
+  font-size: .95rem;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.add-result {
+  background: var(--primary);
+  color: white;
+}
+
+.add-result:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.logout-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   HERO CAROUSEL
+========================================== */
+
+.carousel {
+  width: min(1200px, 95%);
+  margin: 0 auto 40px auto;
+  overflow: hidden;
+  border-radius: 30px;
+  box-shadow: var(--shadow-lg);
+}
+
+.carousel-img {
+  height: 500px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.carousel-inner {
+  border-radius: 30px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:900px) {
+
+  .college-logo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .dashboard-btns {
+    justify-content: center;
+  }
+
+  .college-logo-2 h1 {
+    font-size: 1.8rem;
+  }
+
+  .carousel-img {
+    height: 350px;
+  }
+}
+
+@media(max-width:600px) {
+
+  .college-logo {
+    padding: 20px;
+  }
+
+  .college-logo-1 img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .college-logo-2 h1 {
+    font-size: 1.4rem;
+  }
+
+  .carousel-img {
+    height: 240px;
+  }
+
+  .add-result,
+  .logout-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   DASHBOARD CARDS
+========================================== */
+
+.small-divs {
+  width: min(1200px, 95%);
+  margin: 0 auto 60px auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.small-div-part-1 {
+  background: var(--card);
+  border-radius: 24px;
+  overflow: hidden;
+
+  cursor: pointer;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: .35s ease;
+}
+
+.small-div-part-1:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+}
+
+.small-div-part-2 {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+
+  transition: .4s;
+}
+
+.small-div-part-1:hover .small-div-part-2 {
+  transform: scale(1.08);
+}
+
+.small-div-part-1 .button {
+  padding: 18px;
+  text-align: center;
+
+  font-weight: 800;
+  font-size: 1rem;
+
+  color: var(--text);
+
+  letter-spacing: .5px;
+}
+
+/* ==========================================
+   ABOUT SECTION
+========================================== */
+
+.about-thoughts {
+  width: min(1200px, 95%);
+  margin: 0 auto 70px auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.about-college,
+.about-principal {
+  background: var(--card);
+
+  border-radius: 28px;
+
+  overflow: hidden;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: .35s;
+}
+
+.about-college:hover,
+.about-principal:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.about-college h3,
+.about-principal h3 {
+  padding: 24px 24px 10px;
+
+  font-size: 1.3rem;
+  font-weight: 800;
+
+  color: var(--text);
+}
+
+.college-img,
+.principal-img {
+  width: 100%;
+  height: 260px;
+
+  object-fit: cover;
+}
+
+.about-college p,
+.about-principal p {
+  padding: 0 24px 24px;
+
+  color: var(--text-light);
+
+  line-height: 1.8;
+
+  font-size: .95rem;
+}
+
+.about-college .button,
+.about-principal .button {
+  margin: 0 24px 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--primary);
+  color: white;
+
+  padding: 12px 22px;
+
+  border-radius: 12px;
+
+  font-weight: 700;
+
+  width: fit-content;
+
+  transition: .3s;
+}
+
+.about-college .button:hover,
+.about-principal .button:hover {
+  background: var(--primary-hover);
+}
+
+/* ==========================================
+   SECTION SPACING IMPROVEMENT
+========================================== */
+
+.college-gallery-h1,
+.reaching-us-h1 {
+  text-align: center;
+
+  font-size: 2.2rem;
+  font-weight: 800;
+
+  color: var(--text);
+
+  margin-bottom: 35px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:900px) {
+
+  .about-thoughts {
+    grid-template-columns: 1fr;
+  }
+
+  .college-img,
+  .principal-img {
+    height: 220px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:600px) {
+
+  .small-divs {
+    gap: 18px;
+  }
+
+  .college-gallery-h1,
+  .reaching-us-h1 {
+    font-size: 1.7rem;
+  }
+
+  .about-college h3,
+  .about-principal h3 {
+    font-size: 1.1rem;
+  }
+
+  .college-img,
+  .principal-img {
+    height: 190px;
+  }
+}
+
+/* ==========================================
+   GALLERY SECTION
+========================================== */
+
+.gallery-divs {
+  width: min(1200px, 95%);
+  margin: 0 auto 80px auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.events-gallery,
+.sports-gallery,
+.festival-gallery {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  cursor: pointer;
+
+  box-shadow: var(--shadow-md);
+
+  transition: .35s;
+}
+
+.events-gallery:hover,
+.sports-gallery:hover,
+.festival-gallery:hover {
+  transform: translateY(-8px);
+}
+
+.events-gallery-img,
+.sports-gallery-img,
+.festival-gallery-img {
+  width: 100%;
+  height: 280px;
+
+  object-fit: cover;
+
+  transition: .5s;
+}
+
+.events-gallery:hover img,
+.sports-gallery:hover img,
+.festival-gallery:hover img {
+  transform: scale(1.08);
+}
+
+.events-gallery-h3,
+.sports-gallery-h3,
+.festival-gallery-h3 {
+  position: absolute;
+
+  bottom: 20px;
+  left: 20px;
+
+  color: white;
+
+  font-size: 1.4rem;
+  font-weight: 800;
+
+  z-index: 2;
+}
+
+.events-gallery::after,
+.sports-gallery::after,
+.festival-gallery::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(to top,
+      rgba(0, 0, 0, .65),
+      transparent);
+}
+
+/* ==========================================
+   CONTACT + QUICK LINKS + LOCATION
+========================================== */
+
+.riching-us {
+  width: min(1200px, 95%);
+  margin: 0 auto 70px auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+
+  gap: 24px;
+}
+
+.contact-us,
+.quick-links,
+.location {
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: .3s;
+}
+
+.contact-us:hover,
+.quick-links:hover,
+.location:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+.contact-us h2,
+.quick-links h2,
+.location h2 {
+  color: var(--text);
+
+  font-size: 1.3rem;
+
+  margin-bottom: 18px;
+
+  font-weight: 800;
+}
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.contact-us h4 {
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.contact-paras {
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.contact-us p {
+  color: var(--text-light);
+}
+
+.contact-us-3 {
+  display: flex;
+  gap: 12px;
+
+  margin-top: 18px;
+}
+
+.links {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 12px;
+
+  background: #f1f5f9;
+
+  transition: .3s;
+}
+
+.links:hover {
+  background: #dbeafe;
+  transform: translateY(-4px);
+}
+
+.contact-us-images {
+  width: 26px;
+  height: 26px;
+
+  object-fit: contain;
+}
+
+/* ==========================================
+   QUICK LINKS
+========================================== */
+
+.quick-link-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quick-links-2-1 {
+  padding: 12px 14px;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(135deg,
+      #2563eb,
+      #3b82f6);
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.quick-links-2-1:hover {
+  /* background: #dbeafe;
+  color: var(--primary); */
+  transform: translateX(6px);
+}
+
+/* ==========================================
+   LOCATION
+========================================== */
+
+.location p {
+  color: var(--text-light);
+}
+
+.iframe-map {
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* ==========================================
+   FINAL SPACING
+========================================== */
+
+.contact-us-1,
+.quick-links-1,
+.location-1 {
+  margin-bottom: 16px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:1000px) {
+
+  .gallery-divs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .riching-us {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:700px) {
+
+  .gallery-divs {
+    grid-template-columns: 1fr;
+  }
+
+  .events-gallery-img,
+  .sports-gallery-img,
+  .festival-gallery-img {
+    height: 230px;
+  }
+
+  .events-gallery-h3,
+  .sports-gallery-h3,
+  .festival-gallery-h3 {
+    font-size: 1.15rem;
+  }
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+.loader-body {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  gap: 20px;
+
+  background: #f8fafc;
+}
+
+.ring {
+  width: 70px;
+  height: 70px;
+
+  border: 6px solid #dbeafe;
+  border-top: 6px solid var(--primary);
+
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+}
+
+.loading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   NO COLLEGE PAGE
+========================================== */
+
+.no-college-body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: var(--bg);
+
+  padding: 20px;
+}
+
+.no-college-wrapper {
+  width: min(550px, 100%);
+
+  background: white;
+
+  border-radius: 28px;
+
+  padding: 50px;
+
+  text-align: center;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.add-teacher-h1 {
+  font-size: 1.7rem;
+
+  color: var(--text);
+
+  margin-bottom: 25px;
+}
+
+.no-college-button {
+  border: none;
+
+  background: var(--primary);
+
+  color: white;
+
+  padding: 14px 26px;
+
+  border-radius: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.no-college-button:hover {
+  background: var(--primary-hover);
+  transform: translateY(-3px);
+}
+
+/* ==========================================
+   SMOOTH SCROLL
+========================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+.small-div-part-1,
+.about-college,
+.about-principal,
+.events-gallery,
+.sports-gallery,
+.festival-gallery,
+.contact-us,
+.quick-links,
+.location {
+  animation: fadeUp .7s ease;
+}
+
+/* ==========================================
+   IMAGE IMPROVEMENTS
+========================================== */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==========================================
+   BUTTON IMPROVEMENT
+========================================== */
+
+.button {
+  transition: .3s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   CARD BORDER EFFECT
+========================================== */
+
+.small-div-part-1,
+.about-college,
+.about-principal,
+.contact-us,
+.quick-links,
+.location {
+  position: relative;
+}
+
+.small-div-part-1::before,
+.about-college::before,
+.about-principal::before,
+.contact-us::before,
+.quick-links::before,
+.location::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background: linear-gradient(90deg,
+      var(--primary),
+      var(--accent));
+
+  opacity: 0;
+
+  transition: .3s;
+}
+
+.small-div-part-1:hover::before,
+.about-college:hover::before,
+.about-principal:hover::before,
+.contact-us:hover::before,
+.quick-links:hover::before,
+.location:hover::before {
+  opacity: 1;
+}
+
+/* ==========================================
+   MOBILE POLISH
+========================================== */
+
+@media(max-width:480px) {
+
+  .wrapper {
+    overflow-x: hidden;
+  }
+
+  .college-logo {
+    margin-top: 15px;
+  }
+
+  .small-divs {
+    margin-bottom: 40px;
+  }
+
+  .about-thoughts {
+    margin-bottom: 40px;
+  }
+
+  .gallery-divs {
+    margin-bottom: 40px;
+  }
+
+  .riching-us {
+    margin-bottom: 40px;
+  }
+
+  .contact-us,
+  .quick-links,
+  .location {
+    padding: 18px;
+  }
+
+  .no-college-wrapper {
+    padding: 30px 20px;
+  }
+
+  .add-teacher-h1 {
+    font-size: 1.3rem;
+  }
+}

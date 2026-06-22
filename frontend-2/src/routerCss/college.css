@@ -1,0 +1,672 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cl-body {
+
+    min-height: 100vh;
+
+    background: #f8fafc;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.cl-hero {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 550px;
+
+    overflow: hidden;
+}
+
+.cl-overlay {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 100%;
+}
+
+.cl-hero-image {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.cl-overlay::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(rgba(15, 23, 42, .55),
+            rgba(15, 23, 42, .70));
+
+    z-index: 1;
+}
+
+.cl-hero-content {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    width: 90%;
+
+    max-width: 900px;
+
+    z-index: 2;
+}
+
+.cl-title {
+
+    color: white;
+
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 4px 20px rgba(0, 0, 0, .30);
+}
+
+.cl-description {
+
+    color: #e2e8f0;
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+}
+
+/* ==========================
+   GRID SECTION
+========================== */
+
+.cl-grid {
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 40px 20px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 25px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.cl-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 25px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .05);
+
+    transition: .3s;
+}
+
+.cl-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, .08);
+}
+
+.cl-card-title {
+
+    color: #0f172a;
+
+    font-size: 1.4rem;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+}
+
+/* ==========================
+   CONTACT INFO
+========================== */
+
+.cl-contact-info h3 {
+
+    color: #1e293b;
+
+    margin-bottom: 12px;
+
+    font-size: 1.2rem;
+}
+
+.cl-contact-info p {
+
+    color: #64748b;
+
+    line-height: 1.8;
+
+    margin-bottom: 8px;
+}
+
+/* ==========================
+   SOCIAL LINKS
+========================== */
+
+.cl-social-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.cl-social-btn {
+
+    text-decoration: none;
+
+    padding: 10px 16px;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.cl-social-btn:hover {
+
+    background: #2563eb;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+/* ==========================
+   QUICK LINKS
+========================== */
+
+.cl-links {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.cl-link-btn {
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(135deg,
+            #2563eb,
+            #3b82f6);
+
+    color: white;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+    border: 1px solid #e2e8f0;
+}
+
+.cl-link-btn:hover {
+
+    background: #2563eb;
+
+    color: white;
+
+    transform: translateX(6px);
+}
+
+/* ==========================
+   LOCATION
+========================== */
+
+.cl-location-info {
+
+    display: flex;
+
+    align-items: center;
+}
+
+.cl-location-address {
+
+    color: #475569;
+
+    line-height: 1.8;
+}
+
+/* ==========================
+   MAP SECTION
+========================== */
+
+.cl-map-section {
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 0 20px 50px;
+}
+
+.cl-map-title {
+
+    text-align: center;
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 25px;
+}
+
+.cl-map-wrapper {
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, .08);
+}
+
+.cl-map {
+
+    display: block;
+
+    border: none;
+}
+
+/* ==========================
+   ERROR PAGE
+========================== */
+
+.cl-error {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    color: #ef4444;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:768px) {
+
+    .cl-hero {
+
+        height: 420px;
+    }
+
+    .cl-title {
+
+        font-size: 2.2rem;
+    }
+
+    .cl-description {
+
+        font-size: 1rem;
+    }
+
+    .cl-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .cl-map-title {
+
+        font-size: 1.7rem;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:480px) {
+
+    .cl-hero {
+
+        height: 350px;
+    }
+
+    .cl-title {
+
+        font-size: 1.8rem;
+    }
+
+    .cl-description {
+
+        font-size: .95rem;
+        line-height: 1.6;
+    }
+
+    .cl-grid {
+
+        padding: 20px 15px;
+    }
+
+    .cl-card {
+
+        padding: 18px;
+        border-radius: 18px;
+    }
+
+    .cl-social-links {
+
+        justify-content: center;
+    }
+
+    .cl-map-section {
+
+        padding: 0 15px 30px;
+    }
+
+    .cl-map {
+
+        height: 300px;
+    }
+}
+
+.cl-about-title {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    font-size: 2rem;
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 25px;
+}
+
+.cl-about-line {
+
+    width: 70px;
+    height: 4px;
+
+    border-radius: 20px;
+
+    background: linear-gradient(90deg,
+            #2563eb,
+            #7c3aed);
+}
+
+.cl-about-card {
+
+    background: white;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+
+    padding: 45px;
+
+    border-radius: 30px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, .08);
+
+    position: relative;
+}
+
+.cl-about-card::before {
+
+    content: "🎓";
+
+    position: absolute;
+
+    top: -22px;
+    left: 40px;
+
+    font-size: 2rem;
+
+    background: white;
+
+    padding: 0 10px;
+}
+
+.cl-title {
+
+    animation:
+        fadeHero 1s ease;
+}
+
+@keyframes fadeHero {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.app-loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        linear-gradient(135deg,
+            #f8fafc,
+            #eef2ff);
+
+    z-index: 9999;
+}
+
+/* Card */
+
+.loader-card {
+
+    text-align: center;
+}
+
+/* Main Ring */
+
+.loader-ring {
+
+    width: 140px;
+
+    height: 140px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    background:
+        conic-gradient(from 0deg,
+            #2563eb,
+            #7c3aed,
+            #2563eb);
+
+    animation:
+        spin 1.5s linear infinite;
+
+    padding: 8px;
+
+    box-shadow:
+        0 0 30px rgba(37, 99, 235, .25);
+}
+
+/* Inner Circle */
+
+.loader-ring::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 8px;
+
+    background: white;
+
+    border-radius: 50%;
+}
+
+/* Logo */
+
+.loader-logo {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 2;
+
+    font-size: 34px;
+
+    font-weight: 900;
+
+    color: #2563eb;
+
+    letter-spacing: 2px;
+}
+
+/* Text */
+
+.loader-title {
+
+    margin-top: 28px;
+
+    font-size: 1.6rem;
+
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.loader-subtitle {
+
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg);
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px) {
+
+    .loader-ring {
+
+        width: 110px;
+
+        height: 110px;
+    }
+
+    .loader-logo {
+
+        font-size: 26px;
+    }
+
+    .loader-title {
+
+        font-size: 1.2rem;
+    }
+}
